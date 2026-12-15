@@ -170,6 +170,7 @@
   "OpenVINO/Qwen3.5-9B-int8-ov",
   "OpenVINO/Qwen3.5-9B-nf4-ov",
   "OpenVINO/Qwen3.6-27B-int4-ov",
+  "OpenVINO/Qwen3.6-35B-A3B-int3-ov",
   "OpenVINO/Qwen3.6-35B-A3B-int4-ov",
   "OpenVINO/Qwen3.8-27B-int4-ov",
   "OpenVINO/Qwen3.8-27B-int8-ov",
